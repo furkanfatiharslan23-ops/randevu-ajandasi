@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gizlilik Politikası · Randevu Ajandası</title><link rel="stylesheet" href="style.css"></head>
+<body><main>
+<nav><a href="./">Destek</a><a href="gizlilik.html">Gizlilik</a></nav>
+<h1>Gizlilik Politikası</h1>
+<p class="meta">Randevu Ajandası (iOS) · Yürürlük: 6 Aralık 2026 · Önceki sürüm: 22 Ekim 2026</p>
+
+<p>Randevu Ajandası, randevuyla çalışan uzmanların ve işletmelerin (psikolog, fizyoterapist, diyetisyen, güzellik merkezi, kuaför vb.) kendi randevu ve kişi kayıtlarını telefonunda tutması için hazırlanmış bir ajanda uygulamasıdır. Bu metinde “kişi”, uygulamayı kullanan işletmenin randevu verdiği danışan, hasta ya da müşteriyi anlatır. Metin, uygulamanın hangi verileri işlediğini, bu verilerin nerede tutulduğunu ve neden gerektiğini açıklar.</p>
+
+<h2>Özet</h2>
+<ul>
+<li>Kişi ve randevu kayıtları <strong>yalnızca telefonda</strong> tutulur.</li>
+<li>Uygulamayı kullanmak için uygulama içinden oluşturulan bir <strong>hesap</strong> gerekir. Hesap için e-posta adresi, şifre ve işletme adı işlenir.</li>
+<li>Hesap, uygulama içinden <strong>kalıcı olarak silinebilir</strong>.</li>
+<li>Hesap aynı anda tek telefonda kullanılabilsin diye uygulamanın bu telefona özel rastgele bir <strong>kurulum kimliği</strong> sunucuda tutulur.</li>
+<li>Reklam, analiz ya da izleme aracı yoktur. Veriler satılmaz ve reklam amacıyla paylaşılmaz.</li>
+</ul>
+
+<h2>Hesap ve giriş</h2>
+<p>Hesap, uygulamadaki “Hesap oluştur” bölümünden açılır. Hesap ve giriş için şu veriler işlenir:</p>
+<ul>
+<li><strong>E-posta adresi ve şifre:</strong> Hesabı tanımak için. Şifre sunucuda açık metin olarak değil, tek yönlü özet (hash) olarak saklanır. E-posta adresine doğrulama iletisi ya da tanıtım iletisi gönderilmez.</li>
+<li><strong>İşletme adı:</strong> Kayıt sırasında yazdığınız ad; ekranın üstünde ve hatırlatma mesajlarında gösterilir.</li>
+<li><strong>Oturum bilgisi:</strong> Girişin sürmesi için telefonun güvenli anahtar zincirinde (iOS Keychain) tutulur.</li>
+<li><strong>Giriş kayıtları:</strong> Altyapı sağlayıcısı, güvenlik amacıyla giriş zamanı ve IP adresi gibi teknik kayıtlar tutar.</li>
+</ul>
+
+<h2>Tek cihaz kuralı</h2>
+<p>Bir hesap aynı anda yalnızca bir telefonda kullanılabilir. Bunun için uygulama ilk açılışta bu kuruluma özel <strong>rastgele bir kimlik</strong> üretir. Bu kimlik telefonun donanım kimliği ya da reklam kimliği değildir; başka uygulamalarla ilişkilendirilemez. Girişte bu kimlik ve giriş zamanı sunucuya kaydedilir.</p>
+<p>Aynı hesapla başka bir telefonda giriş yapılırsa önceki telefon kilitlenir. Kilitlenen telefondaki kayıtlar silinmez; yeniden giriş yapılana kadar gösterilmez.</p>
+<p>Uygulama, erişimin hâlâ geçerli olduğunu düzenli olarak sunucuya sorar. İnternet yoksa son başarılı kontrolden sonra 72 saat çalışmaya devam eder; bu süre dolunca bir kez internete bağlanması istenir.</p>
+
+<h2>Telefonda kalan veriler</h2>
+<p>Uygulamayı kullanan kişinin girdiği şu bilgiler <strong>yalnızca cihazda</strong> saklanır ve sunucuya gönderilmez:</p>
+<ul>
+<li>Kişinin adı ve telefon numarası</li>
+<li>Randevu tarihi, saati, süresi, türü (görüşme, seans ya da hizmet) ve notları</li>
+<li>Uygulama ayarları ve seçilen çalışma alanı</li>
+</ul>
+<p>Bunun tek istisnası aşağıdaki isteğe bağlı otomatik WhatsApp hatırlatmasıdır.</p>
+
+<h2>İsteğe bağlı: otomatik WhatsApp hatırlatması</h2>
+<p>Bu özellik varsayılan olarak kapalıdır ve yalnızca WhatsApp Business hattı bağlanabilen işletmelerde Ayarlar’da görünür. “Otomatik WhatsApp” seçilirse, WhatsApp izni verilmiş kişilerin yaklaşan randevuları için yalnızca şu bilgiler sunucuya gönderilir: <strong>kişinin telefon numarası, randevu saati</strong> ve randevuya ait rastgele bir kayıt numarası. Kişinin adı, randevu türü ve randevu notu gönderilmez.</p>
+<p>Mesaj, işletmenin kendi WhatsApp Business hesabı üzerinden Meta altyapısıyla gönderilir ve Meta’nın koşullarına tabidir. Ayarlardan elle gönderim seçildiğinde sunucudaki bekleyen hatırlatmalar iptal edilir. Sunucudaki hatırlatma kayıtları randevu tarihinden <strong>30 gün sonra kendiliğinden silinir</strong>.</p>
+
+<h2>Bildirimler</h2>
+<p>Randevu hatırlatmaları cihazın kendi bildirim sistemiyle, yerel olarak planlanır. Varsayılan ayarda kilit ekranındaki bildirimlerde kişinin adı gösterilmez.</p>
+
+<h2>Mesajlar</h2>
+<p>Randevu verilen kişiye elle hatırlatma ya da onay mesajı göndermek istendiğinde uygulama, WhatsApp ya da Mesajlar uygulamasını hazır bir metinle açar. Mesajı kullanıcı kendisi gönderir. Gönderilen mesaj, ilgili uygulamanın kendi gizlilik koşullarına tabidir.</p>
+
+<h2>Yedekleme</h2>
+<p>Yedek dosyası yalnızca kullanıcı “Yedeği dışa aktar” dediğinde oluşturulur. Dosyanın nereye kaydedileceğini ya da kiminle paylaşılacağını kullanıcı iOS paylaşım menüsünden kendisi seçer. Yedek dosyası kişisel veri içerir ve şifrelenmemiştir; güvenli bir yerde saklanmalıdır.</p>
+<p>iPhone’un iCloud ya da bilgisayar yedeği açıksa, uygulama kayıtları Apple’ın cihaz yedeğine dahil edilebilir. Oturum bilgisi ve kurulum kimliği yalnızca bu telefonda kalacak şekilde saklanır; yedekten yeni bir telefona taşınmaz, yeni telefonda yeniden giriş gerekir.</p>
+
+<h2>Sunucu ve hizmet sağlayıcılar</h2>
+<p>Hesap, tek cihaz kontrolü ve isteğe bağlı otomatik hatırlatma için Supabase altyapısı kullanılır. Sunucular Avrupa Birliği’nde (Frankfurt, Almanya) bulunur. Bu nedenle yukarıda sayılan sınırlı veriler yurt dışındaki bu sunuculara aktarılır. Otomatik WhatsApp hatırlatması kullanılırsa mesaj gönderimi Meta Platforms tarafından yapılır.</p>
+
+<h2>Veri sorumlusu ve KVKK</h2>
+<p>Kişi kayıtlarını uygulamaya giren ve kullanan işletme, 6698 sayılı Kişisel Verilerin Korunması Kanunu kapsamında bu verilerin veri sorumlusudur. Uygulamanın geliştiricisi telefonda kalan kayıtlara erişmez.</p>
+<p>Hesap verileri (e-posta, işletme adı, kurulum kimliği, giriş kayıtları) uygulamanın geliştiricisi tarafından, uygulamaya erişimi sağlamak ve yetkisiz kullanımı önlemek amacıyla işlenir. Otomatik WhatsApp hatırlatması kullanılırsa sunucuya gönderilen telefon numarası ve randevu saati, veri sorumlusu adına ve yalnızca hatırlatma göndermek için işlenir.</p>
+<p>KVKK’nın 11. maddesindeki haklarınızı (bilgi talep etme, düzeltme, silme vb.) kullanmak için <a href="mailto:furkanfatiharslan23+kvkk@gmail.com">furkanfatiharslan23+kvkk@gmail.com</a> adresine e-posta gönderebilirsiniz. Kişisel bilgi içeren talepleri herkese açık destek sayfasına yazmayın.</p>
+
+<h2>Saklama ve silme</h2>
+<ul>
+<li>Telefondaki kayıtlar uygulama içinden silinebilir. Uygulama cihazdan kaldırıldığında telefondaki uygulama verileri de silinir.</li>
+<li><strong>Hesabı silme:</strong> Uygulamada Ayarlar → Hesap → “Hesabımı sil” ile hesap, işletme kaydı, kurulum kimliği ve bekleyen hatırlatma kayıtları sunucudan; bütün kayıtlar ve ayarlar telefondan kalıcı olarak silinir. İşlem geri alınamaz.</li>
+<li>Otomatik WhatsApp hatırlatma kayıtları (telefon numarası ve randevu saati), randevu tarihinden 30 gün sonra kendiliğinden silinir.</li>
+<li>Hesap, işletme adı, kurulum kimliği ve giriş kayıtları hesap silinene kadar saklanır. Uygulamaya giremiyorsanız hesabın silinmesini <a href="mailto:furkanfatiharslan23+kvkk@gmail.com">furkanfatiharslan23+kvkk@gmail.com</a> adresinden de isteyebilirsiniz.</li>
+</ul>
+
+<h2>Çocuklar</h2>
+<p>Uygulama çocuklara yönelik değildir.</p>
+
+<h2>Değişiklikler</h2>
+<p>Uygulamaya veri işleme biçimini değiştiren bir özellik eklenirse, bu politika özellik yayınlanmadan önce güncellenir ve sayfanın başındaki yürürlük tarihi değiştirilir.</p>
+
+<h2>İletişim</h2>
+<p>Genel sorular için <a href="./">destek sayfasını</a>, kişisel verilerle ilgili başvurular için <a href="mailto:furkanfatiharslan23+kvkk@gmail.com">furkanfatiharslan23+kvkk@gmail.com</a> adresini kullanabilirsiniz.</p>
+<footer>© 2026 Furkan Fatih Arslan</footer>
+</main></body></html>
